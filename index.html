@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of Noor Eldin Said, a Software Engineer specializing in backend, systems, and full-stack development.">
+    <title>Noor Eldin Said | Software Engineer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Noor Eldin Said<span class="dot">.</span></a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+                <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-content">
+            <p class="greeting">Hi, I'm</p>
+            <h1 class="name">Noor Eldin Said</h1>
+            <h2 class="role">Software Engineer</h2>
+            <p class="hero-text">Passionate about backend, systems, and building real solutions.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I am a 21-year-old software engineer with 8 months of hands-on professional experience. I work
+                        as a Python developer in an insurance company as part of the development team. I contributed to
+                        many projects, some fully built by me and others collaboratively.</p>
+                    <p>I helped build a full ERP system that is continuously expanding with new modules. I created a
+                        request-based system with advanced data validation (national ID integrity, fraud detection,
+                        encrypted request flow until manager review). I also developed an analytics module that provides
+                        policy analysis, claims statistics, uncollected policies, and company financial projections
+                    </p>
+                    <p>I contributed to a real-time data-sharing script that integrates with FRA authority requirements
+                        to deliver policies and claims instantly. I performed code reviews, ensured code quality,
+                        handled deployments, monitored pull requests, and ensured system stability.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Personal Projects</h2>
+            <div class="projects-grid">
+                <!-- Anim Project -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3 class="project-title">Anim</h3>
+                        <p class="project-description">A text editor/Neovim clone implementing text buffers, cursor
+                            movement, and basic Vim motions with counters.</p>
+                        <div class="project-tags">
+                            <span class="tag">Systems Programming</span>
+                            <span class="tag">Text Editor</span>
+                            <span class="tag">Vim Motions</span>
+                        </div>
+                        <div style="margin-top: 1.5rem;">
+                            <a href="https://github.com/nooreldin2735/Anim" target="_blank" class="btn btn-secondary"
+                                style="font-size: 0.9rem; padding: 0.5rem 1rem;">View Code <i
+                                    class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HTTP Server -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3 class="project-title">HTTP Server</h3>
+                        <p class="project-description">Built a full HTTP server from scratch to understand the
+                            underlying protocols of the web.</p>
+                        <div class="project-tags">
+                            <span class="tag">Systems Programming</span>
+                            <span class="tag">Networking</span>
+                        </div>
+                        <div style="margin-top: 1.5rem;">
+                            <a href="https://github.com/nooreldin2735/Httpserver" target="_blank"
+                                class="btn btn-secondary" style="font-size: 0.9rem; padding: 0.5rem 1rem;">View Code <i
+                                    class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Packet Sniffer -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3 class="project-title">Packet Sniffer</h3>
+                        <p class="project-description">Developed a packet sniffer tool similar to Wireshark for network
+                            analysis and monitoring.</p>
+                        <div class="project-tags">
+                            <span class="tag">Networking</span>
+                            <span class="tag">Security</span>
+                            <span class="tag">Python</span>
+                        </div>
+                        <div style="margin-top: 1.5rem;">
+                            <a href="https://github.com/nooreldin2735/PacketSniffer" target="_blank"
+                                class="btn btn-secondary" style="font-size: 0.9rem; padding: 0.5rem 1rem;">View Code <i
+                                    class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Informant API -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3 class="project-title">Informant API (Graduation Project)</h3>
+                        <p class="project-description">Backend development for a complex system. Built authentication,
+                            recommendation system, nudity-detection AI classifier, file upload system, and custom
+                            encryption module.</p>
+                        <div class="project-tags">
+                            <span class="tag">Backend</span>
+                            <span class="tag">AI Integration</span>
+                            <span class="tag">Security</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PicsyArt -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3 class="project-title">PicsyArt</h3>
+                        <p class="project-description">A Pinterest-style clone with user authentication, image upload,
+                            and recommendation algorithms based on user history.</p>
+                        <div class="project-tags">
+                            <span class="tag">Full Stack</span>
+                            <span class="tag">Recommender Systems</span>
+                        </div>
+                        <div style="margin-top: 1.5rem;">
+                            <a href="https://github.com/nooreldin2735/Picsarty" target="_blank"
+                                class="btn btn-secondary" style="font-size: 0.9rem; padding: 0.5rem 1rem;">View Code <i
+                                    class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-wrapper">
+                <div class="skill-category">
+                    <h3>Languages & Frameworks</h3>
+                    <div class="skills-list">
+                        <span class="skill-item">Python</span>
+                        <span class="skill-item">Django</span>
+                        <span class="skill-item">Flask</span>
+                        <span class="skill-item">.NET Core</span>
+                        <span class="skill-item">SQL / Oracle</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Core Concepts</h3>
+                    <div class="skills-list">
+                        <span class="skill-item">REST APIs</span>
+                        <span class="skill-item">Data Validation</span>
+                        <span class="skill-item">System Architecture</span>
+                        <span class="skill-item">Problem Solving</span>
+                        <span class="skill-item">Debugging</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>DevOps & Tools</h3>
+                    <div class="skills-list">
+                        <span class="skill-item">Linux (Advanced)</span>
+                        <span class="skill-item">Docker</span>
+                        <span class="skill-item">Nginx Architecture</span>
+                        <span class="skill-item">Neovim</span>
+                        <span class="skill-item">Security & Encryption</span>
+                        <span class="skill-item">AI Classifiers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p>Feel free to reach out for collaborations or just a friendly hello.</p>
+                    <div class="social-links">
+                        <a href="mailto:nooreldin2735@gmail.com" class="social-link" title="Email"><i
+                                class="fas fa-envelope"></i></a>
+                        <a href="https://www.linkedin.com/in/noor-eldin-746987190/" target="_blank" class="social-link"
+                            title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/nooreldin2735" target="_blank" class="social-link" title="GitHub"><i
+                                class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" action="#"
+                    onsubmit="event.preventDefault(); alert('Message sent! (Demo only)');">
+                    <div class="form-group">
+                        <input type="text" placeholder="Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2025 Noor Eldin Said. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
